@@ -1,8 +1,4 @@
-#161
-#356 npc responses
 
-
-# Adventure Game
 # app.py
 import os
 #os.environ['SDL_VIDEODRIVER'] = 'cocoa'  # Use native macOS window system
